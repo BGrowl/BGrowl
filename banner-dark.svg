@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240" viewBox="0 0 1000 240" role="img" aria-labelledby="title desc">
+  <title id="title">BGrowl — Robotics, Reinforcement Learning &amp; World Models</title>
+  <desc id="desc">BGrowl: BEng at SUSTech, Incoming MSc at NUS. Building embodied intelligence, from signals and control to latent world models.</desc>
+  <defs>
+    <linearGradient id="bg-dark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#131c2e"/>
+    </linearGradient>
+    <linearGradient id="accent-line-dark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#fb923c"/>
+    </linearGradient>
+    <pattern id="dots-dark" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#334155" opacity="0.65"/>
+    </pattern>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="999" height="239" rx="14" fill="url(#bg-dark)" stroke="#243247"/>
+  <rect x="650" y="1" width="349" height="238" rx="13" fill="url(#dots-dark)"/>
+  <line x1="650" y1="24" x2="650" y2="216" stroke="#1f2d42" stroke-width="1"/>
+
+  <!-- Minimalist latent trajectory & closed-loop control schematic -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M 692 170 C 734 170, 742 126, 784 120 C 826 114, 846 84, 888 76 C 912 71, 932 72, 954 72"
+          stroke="url(#accent-line-dark)" stroke-width="2.6"/>
+    <path d="M 692 170 C 736 168, 764 148, 810 150 C 856 152, 892 118, 954 72"
+          stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="4 5" opacity="0.45"/>
+    <path d="M 692 170 C 724 142, 744 90, 796 84 C 848 78, 898 86, 954 72"
+          stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="3 5" opacity="0.4"/>
+    <path d="M 954 96 C 940 164, 836 196, 718 186"
+          stroke="#64748b" stroke-width="1.2" stroke-dasharray="2 4" opacity="0.55"/>
+  </g>
+
+  <!-- Trajectory nodes -->
+  <g>
+    <circle cx="692" cy="170" r="6" fill="#0d1117" stroke="#38bdf8" stroke-width="2.4"/>
+    <circle cx="784" cy="120" r="5" fill="#0d1117" stroke="#60a5fa" stroke-width="2.2"/>
+    <circle cx="888" cy="76" r="5" fill="#0d1117" stroke="#a78bfa" stroke-width="2.2"/>
+    <circle cx="954" cy="72" r="12" fill="#fb923c" opacity="0.22"/>
+    <circle cx="954" cy="72" r="6" fill="#fb923c"/>
+  </g>
+
+  <!-- Schematic annotations -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#94a3b8">
+    <text x="684" y="194">z₀</text>
+    <text x="777" y="106">z₁</text>
+    <text x="881" y="61">z₂</text>
+    <text x="945" y="53" fill="#fb923c" font-weight="600">z_g</text>
+  </g>
+
+  <!-- Left typography -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="48" y="54" font-size="12" font-weight="700" letter-spacing="1.6" fill="#38bdf8">
+      ROBOTICS  ·  REINFORCEMENT LEARNING  ·  WORLD MODELS
+    </text>
+    <text x="46" y="116" font-size="56" font-weight="800" letter-spacing="-1.6" fill="#f8fafc">
+      BGrowl
+    </text>
+    <text x="48" y="156" font-size="18.5" font-weight="500" fill="#cbd5e1">
+      From signals &amp; embedded control to latent world models.
+    </text>
+    <text x="48" y="198" font-size="13.5" font-weight="500" fill="#94a3b8">
+      BEng @ SUSTech  →  Incoming MSc @ NUS   ·   bgrowlyuki@gmail.com
+    </text>
+  </g>
+</svg>
