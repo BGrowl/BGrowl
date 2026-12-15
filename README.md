@@ -61,16 +61,6 @@ I work across the full stack of embodied systems — bridging real-time embedded
 
 ---
 
-### Tech Stack
-
-| Area | Tools & Frameworks |
-|---|---|
-| **ML & Robotics** | `PyTorch` · `Python` · `C / C++` · `STM32 HAL` · `Arduino` · `Linux` |
-| **Sensing & Hardware** | `MPU6050` · `CanMV K230` · `MAX30102 / PPG` · `SolidWorks` · `PyQt6` |
-| **Engineering** | `Git` · `GitHub Actions` · `pytest` · `ruff` · `JavaScript` · `LaTeX` |
-
----
-
 <p align="center">
   <sub>Open to research collaborations and discussions on robotics, RL, and world models — reach me at <a href="mailto:bgrowlyuki@gmail.com">bgrowlyuki@gmail.com</a>.</sub>
 </p>
